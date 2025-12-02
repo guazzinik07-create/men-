@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Menù della Cena</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #fff3e0, #ffe1c5);
+        color: #333;
+        animation: fadeIn 1s ease;
+    }
+
+    header {
+        text-align: center;
+        padding: 50px 20px;
+        background: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(6px);
+        border-bottom: 2px solid #f4c29a;
+    }
+
+    header h1 {
+        font-size: 2.8rem;
+        margin: 0;
+        letter-spacing: 2px;
+        color: #b25214;
+        animation: slideDown 1s ease;
+    }
+
+    .section-title {
+        font-size: 1.9rem;
+        margin: 40px 0 20px;
+        text-align: center;
+        font-weight: 600;
+        color: #b25214;
+        animation: fadeInUp 1s ease;
+        text-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .menu-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        padding: 20px 40px 60px;
+        max-width: 1300px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 22px;
+        border-radius: 22px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+        animation: fadeInUp 0.9s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle, rgba(255,200,150,0.4), transparent);
+        transform: scale(0);
+        border-radius: 50%;
+        transition: transform 0.5s ease;
+    }
+
+    .card:hover::before {
+        transform: scale(3);
+    }
+
+    .card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 14px 32px rgba(0,0,0,0.18);
+    }
+
+    .card h3 {
+        margin-top: 0;
+        font-size: 1.4rem;
+        color: #b25214;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .description {
+        margin-top: 12px;
+        line-height: 1.6;
+        font-size: 0.98rem;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(25px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Menù della Cena</h1>
+</header>
+
+<h2 class="section-title">Antipasti</h2>
+
+<div class="menu-container">
+    <div class="card">
+        <h3>Crostini con Tonno, Maionese e Cipolline</h3>
+        <p class="description">
+            Crostino di pane tostato con una <strong>spolverata di maionese</strong> sulla base, tonno sminuzzato finemente, cipolline tritate e una <strong>noce di maionese</strong> sopra per un tocco cremoso e scenico.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Crostino con Maionese e Uovo Sodo</h3>
+        <p class="description">
+            Pane caldo con una base morbida di maionese, sormontato da una fetta di uovo sodo perfettamente cotto e una piccola noce di maionese per completare il morso.
+        </p>
+    </div>
+</div>
+
+<h2 class="section-title">Secondi Piatti</h2>
+
+<div class="menu-container">
+    <div class="card">
+        <h3>Bocconcini di Vitello al Pomodoro Dolce</h3>
+        <p class="description">
+            Vitello tenerissimo cotto in passata di pomodoro dolce, cipolla e basilico. Un sugo vellutato e ricco che rende il piatto caldo, avvolgente e perfetto per la scarpetta.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Scaloppine al Limone</h3>
+        <p class="description">
+            Fettine sottili di carne leggermente infarinate e rosolate, sfumate con limone fresco per creare una salsa brillante e profumata.
+        </p>
+    </div>
+</div>
+
+<h2 class="section-title">Dolce</h2>
+
+<div class="menu-container">
+    <div class="card">
+        <h3>Crema Chantilly</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Crema_chantilly.jpg" alt="Crema Chantilly" style="width:100%;border-radius:14px;margin-top:10px;">
+        <p class="description">
+            Una crema soffice e vellutata preparata con panna montata e zucchero a velo. Leggera, elegante e perfetta per chiudere la cena con dolcezza.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
